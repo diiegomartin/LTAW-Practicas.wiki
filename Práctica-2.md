@@ -10,6 +10,7 @@ Esta práctica expande una tienda on-line previa, añadiendo nuevas funcionalida
 * Procesamiento de pedidos con recopilación de datos de envío y pago.
 * El servidor atiende las peticiones en el puerto 9090, y la página principal incluye un buscador con autocompletado para facilitar la búsqueda de productos.
 
+![](https://github.com/diiegomartin/LTAW-Practicas/blob/main/P2/videos/Screenshot_1.png)
 
 ***
 
