@@ -81,6 +81,8 @@ _Navegación de productos:_
 > Cada producto muestra una imagen, nombre, precio y stock disponible. Puede hacer clic en "Ver Detalles" para obtener más información sobre el producto.
 > **Barra de búsqueda: **Utilice la barra de búsqueda en la parte superior para encontrar productos rápidamente. Al escribir 3 o más caracteres, aparecerán sugerencias automáticas.
 
+![](https://github.com/diiegomartin/LTAW-Practicas/blob/main/P2/videos/Intro.gif)
+
 2. Iniciar Sesión
 Para realizar compras, es necesario iniciar sesión.
 > **Acceder a la página de login:** Haga clic en "Log In" en la esquina superior izquierda.
@@ -90,20 +92,17 @@ Para realizar compras, es necesario iniciar sesión.
 * Usuario: usuario, Contraseña: 1234
 > **Inicio de sesión:** Si las credenciales son correctas, será redirigido a la página principal con su sesión iniciada.
 
+![](https://github.com/diiegomartin/LTAW-Practicas/blob/main/P2/videos/InicioSesi%C3%B3n.gif)
+
 3. Visualización de Productos
 > Cada producto tiene su propia página con detalles específicos.
 
-> Detalles del producto: Al hacer clic en "Ver Detalles" en la página principal, accederá a una página con información detallada del producto, incluyendo especificaciones y características.
+> Detalles del producto: Al hacer clic en "Ver Detalles" en la página principal, accederá a una página con información detallada del producto, incluyendo especificaciones y características. Además tienes la barra del buscador para encontrar uno en específico.
 
 4. Añadir al Carrito
 > **Botón "Añadir al Carrito":** En la página principal o en la página de detalles del producto, haga clic en el botón "Añadir al Carrito".
 
 > **Gestión de stock:** El sistema verificará el stock disponible antes de añadir el producto al carrito.
-
-> Como dato importante, el stock podrá ser modíficado internamente unicamente si inicias sesión con el usuario de 'root'.
-
-5. Carrito de Compras
-> En la página del carrito, puede revisar los productos que ha añadido, ajustar cantidades y ver el total.
 
 > **Visualizar carrito:** Haga clic en el icono del carrito en la esquina superior derecha para acceder a su carrito.
 
@@ -111,7 +110,11 @@ Para realizar compras, es necesario iniciar sesión.
 
 > **Eliminar productos:** Haga clic en el icono de la papelera para eliminar un producto del carrito.
 
-6. Finalizar Compra
+> Como dato importante, el stock podrá ser modíficado internamente unicamente si inicias sesión con el usuario de 'root'.
+
+![](https://github.com/diiegomartin/LTAW-Practicas/blob/main/P2/videos/Carrito.gif)
+
+5. Finalizar Compra
 > Una vez que tenga todos los productos deseados en su carrito, puede proceder a finalizar la compra.
 
 > **Acceder a la página de checkout:** Haga clic en el botón "Comprar" en la página del carrito.
@@ -119,3 +122,5 @@ Para realizar compras, es necesario iniciar sesión.
 > **Ingresar información de envío y pago:** Complete el formulario con su nombre, dirección, correo electrónico y número de tarjeta.
 
 > **Confirmar compra:** Haga clic en "Confirmar Compra" para finalizar su pedido. Recibirá una confirmación y el pedido se registrará en la base de datos.
+
+![](https://github.com/diiegomartin/LTAW-Practicas/blob/main/P2/videos/Compra.gif)
