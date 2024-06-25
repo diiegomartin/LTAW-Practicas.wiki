@@ -2,6 +2,8 @@
 
 La aplicación de chat desarrollada es una aplicación nativa de Electron que integra un servidor de chat con una interfaz gráfica que proporciona información detallada sobre el entorno y la funcionalidad del chat. A continuación se describe el propósito y funcionamiento de cada archivo de código involucrado en la aplicación.
 
+![](https://github.com/diiegomartin/LTAW-Practicas/blob/main/P4/video/p4.gif)
+
 
 ***
 
