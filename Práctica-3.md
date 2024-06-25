@@ -6,6 +6,7 @@
 
 # **Descripción General**
 La aplicación web de chat permite que múltiples usuarios se conecten y hablen entre sí a través del navegador. La aplicación consta de un servidor programado en Node.js que se comunica con los clientes utilizando la biblioteca socket.io. Los clientes acceden a la aplicación a través de un navegador web, interactuando con una interfaz desarrollada con HTML, CSS y JavaScript.
+![](https://github.com/diiegomartin/LTAW-Practicas/blob/main/P3/videos/videop3.gif)
 
 ***
 
@@ -18,7 +19,7 @@ El archivo index.html define la estructura de la interfaz de usuario de la aplic
 > La inclusión de los archivos style.css y chat.js, y la biblioteca de socket.io.
 
 2. style.css
-El archivo style.css contiene las reglas de estilo para la aplicación. Define la apariencia de varios elementos como el modal de usuario, el contenedor de chat, la lista de usuarios y los mensajes de chat. También se encarga de la disposición visual de estos elementos para proporcionar una experiencia de usuario agradable.
+> El archivo style.css contiene las reglas de estilo para la aplicación. Define la apariencia de varios elementos como el modal de usuario, el contenedor de chat, la lista de usuarios y los mensajes de chat. También se encarga de la disposición visual de estos elementos para proporcionar una experiencia de usuario agradable.
 
 3. chat.js
 El archivo chat.js contiene la lógica del lado del cliente utilizando JavaScript. Se encarga de:
