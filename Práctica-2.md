@@ -67,7 +67,7 @@ Bienvenido a la tienda on-line de cámaras. Este manual le guiará a través de 
 1. Página Principal
 > Al acceder a la tienda, se encontrará en la página principal. Aquí podrá ver una lista de productos disponibles con sus precios y opciones para ver más detalles o añadirlos al carrito.
 
-_Navegación de productos: _
+_Navegación de productos:_
 > Cada producto muestra una imagen, nombre, precio y stock disponible. Puede hacer clic en "Ver Detalles" para obtener más información sobre el producto.
 > Barra de búsqueda: Utilice la barra de búsqueda en la parte superior para encontrar productos rápidamente. Al escribir 3 o más caracteres, aparecerán sugerencias automáticas.
 
