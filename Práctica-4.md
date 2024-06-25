@@ -1,3 +1,11 @@
+# **INDICE**
+- [Introducción](#introduccion)
+- [Funcionalidades(#funcionalidades)]
+- [Mejoras](#mejoras)
+
+***
+
+
 # **Introducción**
 
 La aplicación de chat desarrollada es una aplicación nativa de Electron que integra un servidor de chat con una interfaz gráfica que proporciona información detallada sobre el entorno y la funcionalidad del chat. A continuación se describe el propósito y funcionamiento de cada archivo de código involucrado en la aplicación.
@@ -54,6 +62,3 @@ Todos los mensajes enviados por los usuarios conectados se muestran en tiempo re
 
 Se ha implementado la funcionalidad de mostrar la URL de conexión como un código QR, lo que mejora la accesibilidad y facilita la conexión de nuevos usuarios desde dispositivos móviles.
 
-
-Resumen
-La combinación de estos archivos crea una aplicación de chat robusta y fácil de usar, que se ejecuta de manera nativa en Electron y proporciona una experiencia de usuario fluida con información en tiempo real y funcionalidades mejoradas para facilitar la conexión y el uso del chat.
