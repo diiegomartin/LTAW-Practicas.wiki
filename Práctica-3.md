@@ -1,3 +1,9 @@
+# **ÍNDICE**
+[Descripción General](#descripción-general)
+[Estructura de Archivos]()#estructura-de-archivos)
+[Funcionamiento](#funcionamiento)
+[Mejoras Implementadas](#mejoras-implementadas)
+
 # **Descripción General**
 La aplicación web de chat permite que múltiples usuarios se conecten y hablen entre sí a través del navegador. La aplicación consta de un servidor programado en Node.js que se comunica con los clientes utilizando la biblioteca socket.io. Los clientes acceden a la aplicación a través de un navegador web, interactuando con una interfaz desarrollada con HTML, CSS y JavaScript.
 
