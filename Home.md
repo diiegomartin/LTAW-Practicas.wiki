@@ -29,11 +29,6 @@ Para la realización de estas prácticas, estoy utilizando el siguiente equipo:
 **Sistema Operativo:**
 - Windows 11
 
-## Enlaces
-Aquí recopilo una serie de enlaces externos que pueden ser de utilidad y están relacionados con la información contenida en esta wiki:
-
-- [Documentación Oficial de Python](https://docs.python.org/3/)
-- [Tutoriales de GitHub](https://guides.github.com/)
 
 ## Licencia
 El contenido de esta wiki está disponible bajo la licencia **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**. Puedes compartir y adaptar el material siempre que des crédito y distribuyas tus contribuciones bajo la misma licencia.
