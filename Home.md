@@ -12,10 +12,10 @@ Bienvenidos a la wiki del repositorio **LTAW-Prácticas**, donde encontrarás to
 
 ## Breve CV
 
-Nombre: Diego Martín Granja
-Edad: 22 años
-Aficiones: Deportes 
-Nacionalidad: Española
+* **Nombre:** Diego Martín Granja
+* **Edad:** 22 años
+* **Aficiones:** Deportes 
+* **Nacionalidad:** Española
 
 ## Descripción Técnica del Equipo
 Para la realización de estas prácticas, estoy utilizando el siguiente equipo:
