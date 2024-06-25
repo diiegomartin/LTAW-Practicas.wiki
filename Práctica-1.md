@@ -1,5 +1,11 @@
 # **Documentación Técnica y Manual de Usuario de la Tienda Online**
 
+## Índice de Contenido
+- [Introducción](#Introducción)
+- [Servidor Web (Back-end)](#ServidorWeb(Back-end))
+- [Presentación al Usuario (Front-end)](#PresentaciónalUsuario(Front-end))
+- [Manual de Usuario](#Manual de Usuario)
+
 # **Introducción**
 Esta aplicación web es una tienda online dedicada a la venta de cámaras fotográficas. Se ha desarrollado tanto el servidor web (back-end) como la presentación al usuario (front-end). A continuación, se detalla la estructura del proyecto y la funcionalidad de cada componente.
 
