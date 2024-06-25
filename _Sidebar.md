@@ -1,4 +1,4 @@
-# ## **Documentación**
+# **Documentación**
 
 - [HOME](./Home)
 - [Práctica 1](./Práctica-1)
