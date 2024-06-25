@@ -47,7 +47,6 @@ Cada producto en la página principal tiene una imagen, nombre, descripción y u
 Al hacer clic en "Ver Detalles", se accede a una página dedicada al producto con especificaciones detalladas y características adicionales.
 ## Regreso a la Página Principal
 Desde la página de detalles de cada producto, se puede volver a la página principal haciendo clic en el enlace "Volver a la Página Principal".
-# **Mejoras Implementadas**
 
 
 
