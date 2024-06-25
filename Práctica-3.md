@@ -54,4 +54,3 @@ El servidor creado con Node.js y Express escucha en el puerto 9090 y sirve los a
 # **Mejoras Implementadas**
 1. Nicknames: Se solicita al usuario un nombre de usuario al iniciar la sesión.
 2. Mostrar usuarios conectados: Se muestra una lista de usuarios conectados en la barra lateral.
-3. Comandos: Se implementaron comandos especiales como /help, /list, /hello y /date para mejorar la interacción del usuario.
