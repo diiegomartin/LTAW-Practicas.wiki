@@ -1,3 +1,10 @@
+## Índice de Contenido
+- [Introducción](#introducción)
+- [Base de Datos en Fichero JSON](#base-de-datos-en-fichero-json)
+- [Página (Front-end)](#página-front-end)
+- [Página del (Back-end)](#back-end)
+- [Manual de Usuario](manueal-de-usuario)
+
 # **Introducción**
 Esta práctica expande una tienda on-line previa, añadiendo nuevas funcionalidades para mejorar la experiencia del usuario. La tienda permite a los usuarios navegar y comprar cámaras fotográficas a través de una interfaz web interactiva, con una base de datos en formato JSON para gestionar usuarios, productos y pedidos.
 
