@@ -1,4 +1,5 @@
 # LTAW-Prácticas Wiki
+![](https://github.com/diiegomartin/LTAW-Practicas/blob/099a693fb01afd594cde3e54dd96ef3191cc411d/P0/Archivos%20actuales.png)
 
 ## Bienvenida
 Bienvenidos a la wiki del repositorio **LTAW-Prácticas**, donde encontrarás toda la información necesaria para entender y seguir las prácticas realizadas.
