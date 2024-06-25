@@ -58,3 +58,44 @@ El back-end de la tienda on-line se encarga de gestionar las peticiones del clie
 
 
 En resumen, el back-end de la tienda on-line proporciona un entorno robusto para manejar las peticiones del cliente, gestionar la autenticación de usuarios y servir los archivos necesarios, todo mientras interactúa con una base de datos en formato JSON para mantener la información de la tienda actualizada.
+
+
+# **Manual de Usuario**
+Introducción
+Bienvenido a la tienda on-line de cámaras. Este manual le guiará a través de las diferentes funcionalidades de la tienda, incluyendo cómo navegar por la página, iniciar sesión, gestionar el carrito de compras y realizar un pedido.
+
+1. Página Principal
+> Al acceder a la tienda, se encontrará en la página principal. Aquí podrá ver una lista de productos disponibles con sus precios y opciones para ver más detalles o añadirlos al carrito.
+
+_Navegación de productos: _
+> Cada producto muestra una imagen, nombre, precio y stock disponible. Puede hacer clic en "Ver Detalles" para obtener más información sobre el producto.
+> Barra de búsqueda: Utilice la barra de búsqueda en la parte superior para encontrar productos rápidamente. Al escribir 3 o más caracteres, aparecerán sugerencias automáticas.
+
+2. Iniciar Sesión
+Para realizar compras, es necesario iniciar sesión.
+> Acceder a la página de login: Haga clic en "Log In" en la esquina superior izquierda.
+> Ingresar credenciales: Introduzca su nombre de usuario y contraseña. Para esta práctica, los usuarios predefinidos son:
+> Usuario: root, Contraseña: 1234> 
+> Usuario: root, Contraseña: 1234
+> Inicio de sesión: Si las credenciales son correctas, será redirigido a la página principal con su sesión iniciada.
+> Usuario: usuario, Contraseña: 1234
+
+3. Visualización de Productos
+> Cada producto tiene su propia página con detalles específicos.
+> Detalles del producto: Al hacer clic en "Ver Detalles" en la página principal, accederá a una página con información detallada del producto, incluyendo especificaciones y características.
+
+4. Añadir al Carrito
+> Para añadir productos al carrito:
+> Botón "Añadir al Carrito": En la página principal o en la página de detalles del producto, haga clic en el botón "Añadir al Carrito".
+> Gestión de stock: El sistema verificará el stock disponible antes de añadir el producto al carrito.
+> 5. Carrito de Compras
+> En la página del carrito, puede revisar los productos que ha añadido, ajustar cantidades y ver el total.
+> Visualizar carrito: Haga clic en el icono del carrito en la esquina superior derecha para acceder a su carrito.
+> Ajustar cantidades: Puede cambiar la cantidad de cada producto directamente en la tabla del carrito.
+> Eliminar productos: Haga clic en el icono de la papelera para eliminar un producto del carrito.
+
+6. Finalizar Compra
+> Una vez que tenga todos los productos deseados en su carrito, puede proceder a finalizar la compra.
+> Acceder a la página de checkout: Haga clic en el botón "Comprar" en la página del carrito.
+> Ingresar información de envío y pago: Complete el formulario con su nombre, dirección, correo electrónico y número de tarjeta.
+> Confirmar compra: Haga clic en "Confirmar Compra" para finalizar su pedido. Recibirá una confirmación y el pedido se registrará en la base de datos.
