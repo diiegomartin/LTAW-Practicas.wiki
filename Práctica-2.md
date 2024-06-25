@@ -11,6 +11,8 @@ Esta práctica expande una tienda on-line previa, añadiendo nuevas funcionalida
 * El servidor atiende las peticiones en el puerto 9090, y la página principal incluye un buscador con autocompletado para facilitar la búsqueda de productos.
 
 
+***
+
 # **Base de Datos en Fichero JSON**
 El fichero tienda.json contiene la base de datos de la tienda. Incluye la siguiente información:
 
@@ -18,6 +20,8 @@ El fichero tienda.json contiene la base de datos de la tienda. Incluye la siguie
 * Productos: Lista de productos disponibles, cada uno con nombre, descripción, precio y cantidad en stock.
 * Pedidos: Registro de pedidos realizados, con nombre de usuario, dirección de envío, número de tarjeta y lista de productos comprados.
 
+
+***
 
 # **Páginas del Front-End**
 1. Página Principal (index.html):
@@ -41,6 +45,9 @@ El fichero tienda.json contiene la base de datos de la tienda. Incluye la siguie
 > Solicita datos de envío y pago.
 > Confirma y registra el pedido.
 
+
+***
+
 # **Back-end**
 El back-end de la tienda on-line se encarga de gestionar las peticiones del cliente, acceder a la base de datos en formato JSON y servir las páginas y datos necesarios. La implementación se realiza con Node.js, utilizando el módulo http para crear el servidor y el módulo fs para manejar el sistema de archivos. El servidor está configurado para atender las peticiones en el puerto 9090.
 
@@ -60,6 +67,8 @@ El back-end de la tienda on-line se encarga de gestionar las peticiones del clie
 En resumen, el back-end de la tienda on-line proporciona un entorno robusto para manejar las peticiones del cliente, gestionar la autenticación de usuarios y servir los archivos necesarios, todo mientras interactúa con una base de datos en formato JSON para mantener la información de la tienda actualizada.
 
 
+***
+
 # **Manual de Usuario**
 Introducción
 Bienvenido a la tienda on-line de cámaras. Este manual le guiará a través de las diferentes funcionalidades de la tienda, incluyendo cómo navegar por la página, iniciar sesión, gestionar el carrito de compras y realizar un pedido.
@@ -69,16 +78,16 @@ Bienvenido a la tienda on-line de cámaras. Este manual le guiará a través de 
 
 _Navegación de productos:_
 > Cada producto muestra una imagen, nombre, precio y stock disponible. Puede hacer clic en "Ver Detalles" para obtener más información sobre el producto.
-> Barra de búsqueda: Utilice la barra de búsqueda en la parte superior para encontrar productos rápidamente. Al escribir 3 o más caracteres, aparecerán sugerencias automáticas.
+> **Barra de búsqueda: **Utilice la barra de búsqueda en la parte superior para encontrar productos rápidamente. Al escribir 3 o más caracteres, aparecerán sugerencias automáticas.
 
 2. Iniciar Sesión
 Para realizar compras, es necesario iniciar sesión.
-> Acceder a la página de login: Haga clic en "Log In" en la esquina superior izquierda.
+> **Acceder a la página de login:** Haga clic en "Log In" en la esquina superior izquierda.
 
 > Ingresar credenciales: Introduzca su nombre de usuario y contraseña. Para esta práctica, los usuarios predefinidos son:
 * Usuario: root, Contraseña: 1234
-* Usuario: root, Contraseña: 1234
-> Inicio de sesión: Si las credenciales son correctas, será redirigido a la página principal con su sesión iniciada.
+* Usuario: usuario, Contraseña: 1234
+> **Inicio de sesión:** Si las credenciales son correctas, será redirigido a la página principal con su sesión iniciada.
 
 3. Visualización de Productos
 > Cada producto tiene su propia página con detalles específicos.
@@ -86,26 +95,26 @@ Para realizar compras, es necesario iniciar sesión.
 > Detalles del producto: Al hacer clic en "Ver Detalles" en la página principal, accederá a una página con información detallada del producto, incluyendo especificaciones y características.
 
 4. Añadir al Carrito
-> Botón "Añadir al Carrito": En la página principal o en la página de detalles del producto, haga clic en el botón "Añadir al Carrito".
+> **Botón "Añadir al Carrito":** En la página principal o en la página de detalles del producto, haga clic en el botón "Añadir al Carrito".
 
-> Gestión de stock: El sistema verificará el stock disponible antes de añadir el producto al carrito.
+> **Gestión de stock:** El sistema verificará el stock disponible antes de añadir el producto al carrito.
 
 > Como dato importante, el stock podrá ser modíficado internamente unicamente si inicias sesión con el usuario de 'root'.
 
 5. Carrito de Compras
 > En la página del carrito, puede revisar los productos que ha añadido, ajustar cantidades y ver el total.
 
-> Visualizar carrito: Haga clic en el icono del carrito en la esquina superior derecha para acceder a su carrito.
+> **Visualizar carrito:** Haga clic en el icono del carrito en la esquina superior derecha para acceder a su carrito.
 
-> Ajustar cantidades: Puede cambiar la cantidad de cada producto directamente en la tabla del carrito.
+> **Ajustar cantidades:** Puede cambiar la cantidad de cada producto directamente en la tabla del carrito.
 
-> Eliminar productos: Haga clic en el icono de la papelera para eliminar un producto del carrito.
+> **Eliminar productos:** Haga clic en el icono de la papelera para eliminar un producto del carrito.
 
 6. Finalizar Compra
 > Una vez que tenga todos los productos deseados en su carrito, puede proceder a finalizar la compra.
 
-> Acceder a la página de checkout: Haga clic en el botón "Comprar" en la página del carrito.
+> **Acceder a la página de checkout:** Haga clic en el botón "Comprar" en la página del carrito.
 
-> Ingresar información de envío y pago: Complete el formulario con su nombre, dirección, correo electrónico y número de tarjeta.
+> **Ingresar información de envío y pago:** Complete el formulario con su nombre, dirección, correo electrónico y número de tarjeta.
 
-> Confirmar compra: Haga clic en "Confirmar Compra" para finalizar su pedido. Recibirá una confirmación y el pedido se registrará en la base de datos.
+> **Confirmar compra:** Haga clic en "Confirmar Compra" para finalizar su pedido. Recibirá una confirmación y el pedido se registrará en la base de datos.
