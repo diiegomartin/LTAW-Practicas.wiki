@@ -1,6 +1,6 @@
 # **INDICE**
 - [Introducción](#introduccion)
-- [Funcionalidades(#funcionalidades)]
+- [Funcionalidades](#funcionalidades)
 - [Mejoras](#mejoras)
 
 ***
